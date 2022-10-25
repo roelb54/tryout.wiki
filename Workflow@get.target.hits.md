@@ -1,1 +1,0 @@
-get.targets.hit() documentation
